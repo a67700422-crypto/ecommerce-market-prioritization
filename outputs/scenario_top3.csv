@@ -1,0 +1,5 @@
+scenario,rank_1,rank_2,rank_3
+base,France,Germany,Belgium
+demand_first,Germany,France,Spain
+repeat_first,France,Germany,Belgium
+returns_first,France,Germany,Belgium

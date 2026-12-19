@@ -1,0 +1,5 @@
+,gross_gbp,orders,repeat_rate,return_value_ratio
+gross_gbp,1.000000,0.984993,0.391075,-0.015459
+orders,0.984993,1.000000,0.477742,-0.062346
+repeat_rate,0.391075,0.477742,1.000000,0.344663
+return_value_ratio,-0.015459,-0.062346,0.344663,1.000000
